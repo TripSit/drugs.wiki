@@ -1,4 +1,4 @@
-## This document is retired as of January 12th, 2026. This page is to serve as an archive for our document.
+## This document is retired as of January 12th, 2026. This page is to serve as an archive for the document.
 
 TripSit Drug Combination Chart | Main Document
 
