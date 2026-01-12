@@ -16,3 +16,4 @@
 
 ## Archive:
 ### [Main Document](https://github.com/TripSit/drugs/wiki/Main-Document-%7C-Combination-Chart-Project-%7C-Retired)
+### [Long-Term Game Plan](https://github.com/TripSit/drugs/wiki/Long%E2%80%90Term-Game-Plan-%7C-TripSit's-Combination-Chart-Project-%7C-Retired)
