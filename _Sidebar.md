@@ -1,10 +1,15 @@
-## [Main ](https://github.com/TripSit/drugs/wiki/Main)
-### [Introduction | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Introduction-%7C-TripSit's-Combination-Chart-Project)
-### [Getting Started | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Getting-Started-%7C-TripSit's-Combination-Chart-Project)
-### [Directory | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Directory-%7C-TripSit's-Combination-Chart-Project)
-### [Interaction Review | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Interaction-Review-%7C-TripSit's-Combination-Chart-Project)
-### [Interaction Template | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Interaction-Template-%7C-TripSit's-Combination-Chart-Project)
-### [Drug Interaction Flag Definitions | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Drug-Interaction-Flag-Definitions-%7C-TripSit's-Combination-Chart-Project)
+## Development:
 ### [Development Information](https://github.com/TripSit/drugs/wiki/Development-Information)
-### [Additional Discussions | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Additional-Discussions-%7C-TripSit's-Combination-Chart-Project)
-### [Additional Research | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Additional-Research-%7C-TripSit's-Combination-Chart-Project)
+
+## Combination Chart Project:
+### [Introduction](https://github.com/TripSit/drugs/wiki/Introduction-%7C-TripSit's-Combination-Chart-Project)
+### [Getting Started](https://github.com/TripSit/drugs/wiki/Getting-Started-%7C-TripSit's-Combination-Chart-Project)
+### [Directory](https://github.com/TripSit/drugs/wiki/Directory-%7C-TripSit's-Combination-Chart-Project)
+### [Interaction Review](https://github.com/TripSit/drugs/wiki/Interaction-Review-%7C-TripSit's-Combination-Chart-Project)
+### [Interaction Template](https://github.com/TripSit/drugs/wiki/Interaction-Template-%7C-TripSit's-Combination-Chart-Project)
+### [Drug Interaction Flag Definitions](https://github.com/TripSit/drugs/wiki/Drug-Interaction-Flag-Definitions-%7C-TripSit's-Combination-Chart-Project)
+### [Additional Discussions](https://github.com/TripSit/drugs/wiki/Additional-Discussions-%7C-TripSit's-Combination-Chart-Project)
+### [Additional Research](https://github.com/TripSit/drugs/wiki/Additional-Research-%7C-TripSit's-Combination-Chart-Project)
+
+## Archive:
+### [Main Document](https://github.com/TripSit/drugs/wiki/Main-Document-%7C-Combination-Chart-Project-%7C-Retired)
