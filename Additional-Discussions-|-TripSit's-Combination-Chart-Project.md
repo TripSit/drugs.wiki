@@ -8,5 +8,5 @@ Within this page you can see additional discussions that we have for the combina
 * [Serotonin Syndrome or Serotonin Toxicity](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.ypm3mcjam99d)
 * [Translations](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.g2mv7guqu8mn)
 ***
-> You can see this documents mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.r1075gctrr5d
+> You can see this document's mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.r1075gctrr5d
 ).
