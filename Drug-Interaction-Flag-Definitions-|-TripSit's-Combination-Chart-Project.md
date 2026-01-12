@@ -15,4 +15,4 @@ There is considerable risk of physical harm when taking these combinations, they
 **Dangerous:**
 These combinations are considered extremely harmful and should always be avoided. Reactions to these drugs taken in combination are highly unpredictable and have a potential to cause death.
 ***
-> You can see this documents mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.ktbz2ai93w75).
+> You can see this document's mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.ktbz2ai93w75).
