@@ -18,4 +18,4 @@ As mentioned in the [Getting Started tab](https://docs.google.com/document/d/1cT
 * Peer review (beta) stage interactions can be found directly in our [database](https://github.com/TripSit/drugs/blob/main/combos.json)
   * The rest of our interactions in the beta stage are in the process of being added to our database (within combos.json and drugs.json). These can be found in our [GitHub repository's issue page](https://github.com/TripSit/drugs/issues)
 ***
-> You can see this documents mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.hes2o8vnv86b).
+> You can see this document's mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.hes2o8vnv86b).
