@@ -1,4 +1,4 @@
-# Welcome to the TripSit Drugs GitHub Repository!
+# Welcome to the TripSit Drugs GitHub Repository Wiki!
 ## [Main ](https://github.com/TripSit/drugs/wiki/Main)
 ### [Introduction | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Introduction-%7C-TripSit's-Combination-Chart-Project)
 ### [Getting Started | Combination Chart Project](https://github.com/TripSit/drugs/wiki/Getting-Started-%7C-TripSit's-Combination-Chart-Project)
