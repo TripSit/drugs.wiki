@@ -60,3 +60,5 @@ I greatly appreciate all of the contributions that everyone has been making and 
 
 As always, much love,
 utaninja
+***
+> You can see this documents mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.n38t0jixewto).
