@@ -18,6 +18,7 @@
   * [Long-Term Game Plan (retired)](https://docs.google.com/document/d/1oEl-ZvfECPmadBxXbwIkP6kOUYJyf01DqBTxvP8O0Iw/edit?tab=t.0)
   * [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?usp=sharing)
   * [Translation Sheet](https://docs.google.com/spreadsheets/d/1h7iJ7PN8a3DtN9aaI5zkPR5VY6CbJO2SlOmD8xj3r04/edit?usp=sharing)
+  * [GitHub Wiki](https://github.com/TripSit/drugs/wiki)
 ### Contact Methods:
 [Discord](https://discord.gg/tripsit) is generally the fastest and easiest way to get in contact.
 * Direct Discord Usernames:
