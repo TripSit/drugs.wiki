@@ -1,4 +1,5 @@
-Additional Discussions:
+### Additional Discussions:
+> Last Updated January 7th 2026
 
 Within this page you can see additional discussions that we have for the combination chart project. Please feel free to comment here for any additional suggestions.
 * [4-methylmethcathinone classification](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.fggdi98df3fh)
