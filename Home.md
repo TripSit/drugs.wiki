@@ -1,4 +1,5 @@
-# **Welcome to the TripSit Drugs GitHub Repository Wiki!**
+# **Welcome to the TripSit's Drug GitHub Repository Wiki!**
+<img width="1280" height="256" alt="TSRedditBanner" src="https://github.com/user-attachments/assets/3d4ae408-c363-4557-9a02-3b9928f26bd7" />
 
 ## Development:
 ### [Development Information](https://github.com/TripSit/drugs/wiki/Development-Information)
