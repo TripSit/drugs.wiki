@@ -15,4 +15,4 @@
 ### [Additional Research](https://github.com/TripSit/drugs/wiki/Additional-Research-%7C-TripSit's-Combination-Chart-Project)
 
 ## Archive:
-### [Main Document](https://github.com/TripSit/drugs/wiki/Main-Document-%7C-TripSit's-Combination-Chart-Project-%7C-Retired)
+### [Main Document](https://github.com/TripSit/drugs/wiki/Main-Document-%7C-Combination-Chart-Project-%7C-Retired)
