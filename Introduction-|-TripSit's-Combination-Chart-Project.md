@@ -17,4 +17,4 @@
 * For further discussions, you are encouraged to join our [Discord](https://discord.gg/tripsit)!
   * Once joined, you can click [here](https://discord.com/channels/179641883222474752/1168216953924624464) to jump directly into our project’s channel!
 ***
-> You can see this documents mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.4hg4h424guc7).
+> You can see this document's mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.4hg4h424guc7).
