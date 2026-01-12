@@ -13,3 +13,6 @@
 ### [Drug Interaction Flag Definitions](https://github.com/TripSit/drugs/wiki/Drug-Interaction-Flag-Definitions-%7C-TripSit's-Combination-Chart-Project)
 ### [Additional Discussions](https://github.com/TripSit/drugs/wiki/Additional-Discussions-%7C-TripSit's-Combination-Chart-Project)
 ### [Additional Research](https://github.com/TripSit/drugs/wiki/Additional-Research-%7C-TripSit's-Combination-Chart-Project)
+
+## Archive:
+### [Main Document](https://github.com/TripSit/drugs/wiki/Main-Document-%7C-TripSit's-Combination-Chart-Project-%7C-Retired)
