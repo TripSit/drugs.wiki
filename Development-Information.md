@@ -1,8 +1,6 @@
 ### This page is to serve as an introduction to interested developers to help explain ongoing development projects within TripSit.
 > This page is currently a rough draft as of December 23rd 2025. (_Last Updated January 7th 2026_)
 
-> You can see its mirrored tab on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.y19lvao32dzj).
-
 * We would greatly benefit from more developers, ranging from UX/UI design to backend server administration. If you are interested in learning more, please reach out on any of the contact methods provided. If you’d like to take up a new project of your own, we would be more than welcome and happy to discuss further. We are always happy to discuss, guide, and share more information!
 
 ### Combination Chart
@@ -82,3 +80,5 @@ Our website is built on next.js and 99% of our codebase is typescript/javascript
 We want to move the rest of our websites, such as our different tools, all under the same next.js framework so everything is visually the same and in the same project. Currently it’s fairly scattered among different repositories. They are all dockerized, but some of them are written in PHP and converted to ts/tsx to use on the website.
 
 Additional website projects include a need for a [feedback form](https://github.com/TripSit/website/issues/196), improvements to our [digital website generator](https://github.com/TripSit/website/issues/197) to allow for sources, [nicknames](https://github.com/TripSit/website/issues/197), translations, and a way to [archive cited trip reports](https://github.com/TripSit/website/issues/198).
+***
+> You can see this document's mirrored page on our [Research Document](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.y19lvao32dzj).
