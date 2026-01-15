@@ -1,7 +1,8 @@
 ### 4-methylmethcathinone classification
 > Last Updated January 15th 2026
+> https://github.com/TripSit/drugs/issues/350
+
 Note: This document does not duplicate over all comments from the google docs.
-https://github.com/TripSit/drugs/issues/350
 ***
 **Following the discussion below, we’ve decided to use 4-MMC instead of mephedrone. Thanks to everyone that contributed to this! Please feel free to continue the discussion anytime.**
 ***
