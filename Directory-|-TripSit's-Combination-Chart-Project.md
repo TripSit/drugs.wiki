@@ -1,5 +1,5 @@
 ## TripSit Directory
-> Last Updated January 7th 2026
+> Last Updated January 18th 2026
 ### Main:
   * [Discord Combination Chart Channel](https://discord.com/channels/179641883222474752/1168216953924624464)
   * [Discord Development Channel](https://discord.com/channels/179641883222474752/834965529239355424)
@@ -38,6 +38,7 @@ Also known as Eric
 * [Introduction](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.4hg4h424guc7)
 * [Directory](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.n38t0jixewto)
 * [Getting Started](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.n38t0jixewto)
+* [Task timeline](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.cjyvtqxsdsqh)
 * [Interaction Review](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.hes2o8vnv86b)
   * [4-MMC](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.li1niw66pmba)
   * [Diphenhydramine](https://docs.google.com/document/d/1cT4wONr4GsijbzeYPAFpSpZh0Mq5u7SEQkTHbxDxAVA/edit?tab=t.1qqfmxcei7ah)
