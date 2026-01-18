@@ -6,6 +6,7 @@
 ## Combination Chart Project:
 ### [Introduction](https://github.com/TripSit/drugs/wiki/Introduction-%7C-TripSit's-Combination-Chart-Project)
 ### [Getting Started](https://github.com/TripSit/drugs/wiki/Getting-Started-%7C-TripSit's-Combination-Chart-Project)
+### [Task timeline](https://github.com/TripSit/drugs/wiki/Task-Timeline-%7C-TripSit's-Combination-Chart-Project)
 ### [Directory](https://github.com/TripSit/drugs/wiki/Directory-%7C-TripSit's-Combination-Chart-Project)
 ### [Interaction Review](https://github.com/TripSit/drugs/wiki/Interaction-Review-%7C-TripSit's-Combination-Chart-Project)
 ### [Interaction Template](https://github.com/TripSit/drugs/wiki/Interaction-Template-%7C-TripSit's-Combination-Chart-Project)
