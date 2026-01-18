@@ -5,8 +5,8 @@ This tab serves as an overview of the tasks required for the upcoming chart rele
 There are additional tasks to be done, but none are dependent on the chart’s release
 
 #### Part 1: Content, Graphics, Development
-Content:
-Complete peer review of the new combinations
+**Content:**
+* Complete peer review of the new combinations
 
 **Graphics:**
 * Combination Chart has the new order implemented
